@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MentalLogic | Analisis Lifestyle & Kesehatan Mental</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: #f8fafc;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #3b82f6, #1e3a8a, #0f172a);
+        }
+        .blob {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(147, 51, 234, 0.1) 100%);
+            filter: blur(80px);
+            border-radius: 50%;
+            z-index: -1;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+</head>
+<body class="text-slate-900 overflow-x-hidden">
+
+    <div class="blob top-[-10%] left-[-10%]"></div>
+    <div class="blob bottom-[20%] right-[-10%]"></div>
+
+    <header class="hero-gradient text-white pt-24 pb-48 px-6 relative overflow-hidden text-center">
+        <div class="max-w-5xl mx-auto relative z-10">
+            <div class="mb-8">
+                <span class="inline-block px-6 py-2 text-xs font-bold tracking-widest uppercase bg-white/10 border border-white/20 rounded-full backdrop-blur-md">
+                    Data Warehouse & Visualization
+                </span>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-8 tracking-tight leading-tight">
+                Analisis Lifestyle & <br>
+                <span class="text-emerald-300 italic">Kesehatan Mental</span>
+            </h1>
+
+            <p class="text-lg md:text-xl font-light opacity-80 max-w-2xl mx-auto leading-relaxed">
+                Visualisasi data interaktif mengenai pengaruh kebiasaan harian terhadap kondisi psikologis dan tingkat stres responden secara komprehensif.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 -mt-32 relative z-20">
+        
+        <section class="glass-card rounded-[2.5rem] shadow-2xl shadow-blue-900/20 overflow-hidden mb-12 border border-white/50">
+            <div class="p-10 md:p-16 flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/2">
+                    <h2 class="text-2xl font-bold mb-6 text-slate-800">Latar Belakang Analisis</h2>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        Kesehatan mental merupakan fondasi penting dalam produktivitas manusia. Salah satu indikator yang sering diabaikan adalah pola hidup digital dan waktu istirahat.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Analisis ini bertujuan untuk melihat pola hubungan: Apakah peningkatan durasi layar atau jam kerja berbanding lurus dengan perubahan kondisi mental seseorang?
+                    </p>
+                </div>
+
+                <div class="md:w-1/2 grid grid-cols-2 gap-6 w-full">
+                    <div class="bg-white/60 p-8 rounded-3xl text-center border border-white shadow-sm">
+                        <span class="block text-4xl font-extrabold text-blue-600 mb-2">5</span>
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Kategori Kondisi</span>
+                    </div>
+                    <div class="bg-white/60 p-8 rounded-3xl text-center border border-white shadow-sm">
+                        <span class="block text-4xl font-extrabold text-blue-600 mb-2">3.000+</span>
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Total Responden</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-card rounded-[2.5rem] p-8 md:p-12 mb-20 shadow-xl border border-white/50">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-4">
+                    <h5 class="text-blue-600 text-xl font-bold mb-3">Garis Tren</h5>
+                    <p class="text-sm text-slate-500 leading-relaxed">Menunjukkan arah hubungan antar variabel harian dan kondisi mental.</p>
+                </div>
+                <div class="p-4 border-l border-slate-200">
+                    <h5 class="text-indigo-600 text-xl font-bold mb-3">R-Squared ($R^2$)</h5>
+                    <p class="text-sm text-slate-500 leading-relaxed">Menunjukkan seberapa besar pengaruh variabel bebas terhadap variabel terikat.</p>
+                </div>
+                <div class="p-4 border-l border-slate-200">
+                    <h5 class="text-emerald-600 text-xl font-bold mb-3">P-Value</h5>
+                    <p class="text-sm text-slate-500 leading-relaxed">Menentukan tingkat signifikansi atau keabsahan pola hubungan dalam data.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="space-y-24 mb-24">
+            
+            <section class="group">
+                <div class="flex flex-col lg:flex-row gap-12 items-start">
+                    <div class="lg:w-1/3 sticky top-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 flex items-center justify-center bg-blue-600 text-white rounded-xl font-bold">01</span>
+                            <h3 class="text-2xl font-bold text-slate-800">Digital Life</h3>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-4 text-blue-700">Waktu Layar & Interaksi Sosial</h4>
+                        <p class="text-slate-600 leading-relaxed text-justify">
+                            Banyak yang mengira screen time tinggi otomatis merusak interaksi sosial. Disini kami membagi subjek kami sesuai dengan kondisi mentalnya. Tujuan kami ialah menganalisis apakah ada hubungan antara screen time terhadap interaksi sosial. Hasilnya data menunjukkan trend line yang cenderung stabil. Dimana ternyata screen time tinggi atau rendah tidak berpengaruh terhadap interaksi seseorang. Namun terdapat kasus pada kondisi mental PTSD dimana ternyata screentime dapat mempengaruhi interaksi sosial, namun tidak signifikan karna nilai R-Squared < 1. 
+                        </p>
+                    </div>
+                    <div class="lg:w-2/3 w-full bg-white p-4 rounded-[2rem] shadow-xl border border-slate-100 group-hover:shadow-blue-500/5 transition-all duration-500">
+                        <div class='tableauPlaceholder' id='viz1766925727912'></div>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="border-slate-200">
+
+            <section class="group">
+                <div class="flex flex-col lg:flex-row-reverse gap-12 items-start">
+                    <div class="lg:w-1/3 sticky top-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 flex items-center justify-center bg-indigo-600 text-white rounded-xl font-bold">02</span>
+                            <h3 class="text-2xl font-bold text-slate-800">Productivity</h3>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-4 text-indigo-700">Jam Kerja vs Kebahagiaan</h4>
+                        <p class="text-slate-600 leading-relaxed text-justify">
+                            Banyak orang berasumsi bahwa beban kerja yang tinggi (jam kerja panjang) akan secara otomatis menurunkan tingkat kebahagiaan seseorang. Namun, analisis kami menunjukkan hasil yang berbeda: garis tren kebahagiaan cenderung stabil/datar di semua kategori kondisi mental. Hal ini mengindikasikan bahwa durasi kerja mingguan (baik 20 jam maupun 60 jam) tidak menjadi penentu utama skor kebahagiaan individu. Secara statistik, nilai R-Squared yang mendekati nol membuktikan bahwa kebahagiaan bersifat sangat subjektif dan dipengaruhi oleh faktor kualitatif lain di luar durasi kerja teknis.
+                        </p>
+                    </div>
+                    <div class="lg:w-2/3 w-full bg-white p-4 rounded-[2rem] shadow-xl border border-slate-100 group-hover:shadow-indigo-500/5 transition-all duration-500">
+                        <div class='tableauPlaceholder' id='viz1766925872776'></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-slate-900 rounded-[3rem] p-8 md:p-12 text-white overflow-hidden relative shadow-2xl">
+                <div class="flex flex-col lg:flex-row gap-12 items-center">
+                    <div class="lg:w-1/3">
+                        <h3 class="text-3xl font-bold mb-6 italic text-emerald-400">"The Sleep Threshold"</h3>
+                        <p class="text-slate-300 leading-relaxed text-justify">
+                            Melalui visualisasi heatmap, kami menemukan adanya pola konsentrasi massa yang menarik pada variabel tidur. Mayoritas responden berada pada rentang 6 hingga 7 jam tidur, yang merupakan 'zona aman'. Namun, data ini juga menyoroti titik kritis: terdapat peningkatan jumlah individu dengan level stres tinggi (High Stress) pada kelompok yang memiliki waktu tidur di bawah 5 jam. Berbeda dengan jam kerja, durasi tidur menunjukkan kaitan yang lebih erat dengan stabilitas emosional, di mana kurangnya istirahat menjadi pemicu dominan meningkatnya level stres pada hampir seluruh kondisi mental.
+                        </p>
+                    </div>
+                    <div class="lg:w-2/3 w-full bg-white/5 p-4 rounded-2xl backdrop-blur-sm border border-white/10">
+                        <div class='tableauPlaceholder' id='viz1766925917048'></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="group pb-20">
+                <div class="flex flex-col lg:flex-row gap-12 items-start">
+                    <div class="lg:w-1/3 sticky top-10">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 flex items-center justify-center bg-emerald-600 text-white rounded-xl font-bold">03</span>
+                            <h3 class="text-2xl font-bold text-slate-800">Sleep Distribution</h3>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed text-justify">
+                            Jika kita melihat sebaran data secara lebih mendalam melalui boxplot, terlihat bahwa durasi tidur pada kelompok kondisi mental tertentu memiliki variabilitas yang tinggi dibandingkan kelompok 'None'. Meskipun secara rata-rata (median) semua kelompok tidur sekitar 6-7 jam, kami menemukan banyak data ekstrem (outliers) pada penderita depresi dan kecemasan yang hanya tidur dalam rentang 2 hingga 4 jam. Ketidakteraturan pola tidur ini menjadi indikator penting dalam analisis kesehatan mental, di mana semakin tidak stabil jam istirahat seseorang, semakin besar kemungkinan adanya korelasi dengan ketidakstabilan kondisi psikologisnya.
+                        </p>
+                    </div>
+                    <div class="lg:w-2/3 w-full bg-white p-4 rounded-[2rem] shadow-xl border border-slate-100 group-hover:shadow-emerald-500/5 transition-all duration-500">
+                        <div class='tableauPlaceholder' id='viz1766925972318'></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="mb-24">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-800 mb-4">Interactive Dashboard Explorer</h2>
+                <p class="text-slate-500">Gunakan dashboard interaktif di bawah ini untuk eksplorasi data secara mendalam.</p>
+            </div>
+            <div class="glass-card p-4 md:p-8 rounded-[2.5rem] shadow-2xl border border-white/50">
+                <div class='tableauPlaceholder' id='viz1767507327773' style='position: relative; width: 100%;'>
+                    <noscript>
+                        <a href='#'><img alt='Mental Health Dashboard' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Bo&#47;Book1_17669239680130&#47;AnalisisPengaruhLifestyleTerhadapKesehatanMental1&#47;1_rss.png' style='border: none' /></a>
+                    </noscript>
+                    <object class='tableauViz' style='display:none;'>
+                        <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> 
+                        <param name='embed_code_version' value='3' /> 
+                        <param name='site_root' value='' />
+                        <param name='name' value='Book1_17669239680130&#47;AnalisisPengaruhLifestyleTerhadapKesehatanMental1' />
+                        <param name='tabs' value='no' />
+                        <param name='toolbar' value='yes' />
+                        <param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Bo&#47;Book1_17669239680130&#47;AnalisisPengaruhLifestyleTerhadapKesehatanMental1&#47;1.png' /> 
+                        <param name='animate_transition' value='yes' />
+                        <param name='display_static_image' value='yes' />
+                        <param name='display_spinner' value='yes' />
+                        <param name='display_overlay' value='yes' />
+                        <param name='display_count' value='yes' />
+                        <param name='language' value='en-US' />
+                    </object>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gradient-to-br from-blue-600 to-indigo-800 text-white p-12 md:p-20 rounded-[3rem] mb-20 relative overflow-hidden shadow-2xl text-center">
+            <h2 class="text-4xl font-extrabold mb-8 uppercase tracking-tight italic">Kesimpulan Akhir</h2>
+            <p class="text-xl opacity-90 max-w-4xl mx-auto leading-relaxed font-light">
+                Kesehatan mental merupakan hasil dari interaksi kompleks berbagai kebiasaan harian. Meskipun teknologi dan jam kerja berperan, <strong>kualitas tidur</strong> tetap menjadi fondasi paling krusial dalam memprediksi ketahanan psikologis seseorang.
+            </p>
+        </section>
+
+        <footer class="text-center text-slate-400 text-sm pb-16 pt-8 border-t border-slate-200">
+            <p class="font-medium">MentalLogic Team © 2026</p>
+            <p class="mt-2 opacity-60 italic">Visualized with Tableau Public | Designed with Tailwind CSS</p>
+        </footer>
+
+    </main>
+
+    <script type="text/javascript">
+        // Helper Viz Loader
+        function loadViz(id, name) {
+            var divElement = document.getElementById(id);
+            var vizElement = document.createElement('object');
+            vizElement.className = 'tableauViz';
+            vizElement.style.display = 'none';
+            
+            var params = [
+                ['host_url', 'https%3A%2F%2Fpublic.tableau.com%2F'],
+                ['embed_code_version', '3'],
+                ['site_root', ''],
+                ['name', name],
+                ['tabs', 'no'],
+                ['toolbar', 'yes'],
+                ['animate_transition', 'yes'],
+                ['display_static_image', 'yes'],
+                ['display_spinner', 'yes'],
+                ['display_overlay', 'yes'],
+                ['display_count', 'yes'],
+                ['language', 'en-US']
+            ];
+
+            params.forEach(function(p) {
+                var paramElement = document.createElement('param');
+                paramElement.name = p[0];
+                paramElement.value = p[1];
+                vizElement.appendChild(paramElement);
+            });
+
+            vizElement.style.width = '100%'; 
+            vizElement.style.height = (divElement.offsetWidth > 800) ? '550px' : '400px'; 
+            vizElement.style.borderRadius = '1.5rem';
+
+            divElement.appendChild(vizElement);
+
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        }
+
+        // Dashboard Utama Loader
+        function initMainDashboard() {
+            var divElement = document.getElementById('viz1767507327773');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            if (divElement.offsetWidth > 800) { 
+                vizElement.style.width='100%'; 
+                vizElement.style.height=(divElement.offsetWidth * 0.75) + 'px';
+            } else if (divElement.offsetWidth > 500) { 
+                vizElement.style.width='100%'; 
+                vizElement.style.height=(divElement.offsetWidth * 0.75) + 'px';
+            } else { 
+                vizElement.style.width='100%'; 
+                vizElement.style.height='1277px';
+            }
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        }
+
+        window.addEventListener('DOMContentLoaded', function() {
+            loadViz('viz1766925727912', 'Analisiskeberpengaruhanscreentimeterhadapsocialinteraksiseseorangpadakondisimentaltertentu/Analisiskeberpengaruhanscreentimeterhadapsocialinteraksiseseorangpadakondisimentaltertentu');
+            loadViz('viz1766925872776', 'Analisiskeberpengaruhanjamkerjaterhadapkebahagiaanseseorangpadakondisimentaltertentu/Analisiskeberpengaruhanjamkerjaterhadapkebahagiaanseseorangpadakondisimentaltertentu');
+            loadViz('viz1766925917048', 'AnalisisPengaruhjamtidurterhadapkondisimentaldanlevelstress/AnalisisPengaruhjamtidurterhadapkondisimentaldanlevelstress');
+            loadViz('viz1766925972318', 'DistribusiJamTidurperKondisiMental/DistribusiJamTidurperKondisiMental');
+            initMainDashboard();
+        });
+    </script>
+</body>
+</html>
